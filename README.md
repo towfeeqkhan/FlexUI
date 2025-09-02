@@ -1,12 +1,18 @@
-# React + Vite
+## **FlexUI** 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+<img width="1920" height="1080" alt="Screenshot (169)" src="https://github.com/user-attachments/assets/8fabee16-1017-42e2-9c79-7c930d4f0282" />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+Animated React component library built with Tailwind and Framer Motion, designed for modern, smooth, and responsive interfaces. It provides pre-built, customizable components that bring life to any web project with sleek animations and clean design.
+
+[View Live Project](https://flexui-web.vercel.app/)
+
+
+---
+
+### **Contributing 🤝**
+
+We welcome contributions! If you have suggestions for new features, or improvements, feel free to open an issue or submit a pull request.
