@@ -1,0 +1,39 @@
+.pill-nav {
+  position: relative !important;
+  z-index: 1 !important;
+  width: 100% !important;
+  transform: none !important;
+  top: 0 !important;
+  left: 0 !important;
+}
+
+.pill-nav nav {
+  position: relative !important;
+  z-index: 1 !important;
+  transform: none !important;
+  top: 0 !important;
+  left: 0 !important;
+}
+
+.pill-nav .pill-container {
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+/* Ensure mobile menu stays within container */
+.pill-nav .md\:hidden {
+  position: absolute !important;
+  z-index: 10 !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+}
+
+/* Component preview container */
+.component-preview-container {
+  position: relative !important;
+  z-index: 1 !important;
+  overflow: hidden !important;
+  isolation: isolate !important;
+  contain: layout !important;
+  min-height: 200px !important;
+}
